@@ -3,7 +3,7 @@ Functions to simplify hashing files and strings and creating a treeview with fil
 
 # Importing
 ```python
-from py_essetials import hashing as al
+from py_essetials import hashing as hs
 ```
 
 # What does the hasing.py contain?
