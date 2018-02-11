@@ -22,6 +22,13 @@ The parameters:
 - `chars` (string) contains the available letters. Defaultly are uppercased ascii letters.
 - `numbers` (bool) if numbers should be included in the generated string. They could also be inside of `chars`.
 - `uppercase` (bool) if this is `True` the letters will be uppercased.
+```python
+print(randomString(4))  # "le4o"
+print(randomString(2, "abcd"))  # "ca"
+print(randomString(5, numbers=False))  # "wpevn"
+print(randomString(8, "abcdef", True, True))  # "1Ef67CC2"
+```
+
 
 ## `randomRGB()`
 Returna a random RGB tuple.
@@ -42,7 +49,7 @@ Retuns `True` or `False`.
 For a quick randomized decision in if-loops.
 ```python
 # Example
-if coinflip():
+if sr.coinflip():
     print("A")
 else:
     print("B")
