@@ -1,7 +1,44 @@
 # simpleRandom
-Implementations of the random package.
+High-level implementations of the random package.
 - random strings
 - random RGB tuples
 - random Hexcolor
 - coinflip
+
+# Importing
+```python
+from Py_essentials import simpleRandom as sr
+```
+# What does the advancedList.py contain?
+- `randomString(digits, chars=string.ascii_uppercase, numbers=True, uppercase=False)`
+- `randomRGB()`
+- `randomHexColor()`
+- `coinflip()
+
+## `randomString(digits, chars=string.ascii_uppercase, numbers=True, uppercase=False)`
+This function let you generate random strings.
+The parameters:
+- `digits` (int) set the lenght of the string.
+- `chars` (string) contains the available letters. Defaultly are uppercased ascii letters.
+- `numbers` (bool) if numbers should be included in the generated string. They could also be inside of `chars`.
+- `uppercase` (bool) if this is `True` the letters will be uppercased.
+
+## `randomRGB()`
+Returna a random RGB tuple.
+```python
+# Example:
+(176, 23, 59)
+```
+
+## `randomHexColor()`
+Returna a random Hex/HTML color string.
+```python
+# Example:
+"#ef5c76
+```
+
+
+
+
+
 
