@@ -26,7 +26,7 @@ This method returns `True` if an filesystemobject is a file. This method is used
 By giving this method a directory path it will generate a json-formmatted treeview of all files and subdirectories.
 The files are also getting hashed.
 
-This is how a hashtree looks:
+This is how a hashtree looks with `sha1`:
 ```json
 {
     "LICENSE": "1e69fdee9a5b6a177b20178014ffd56e0f64c417",
