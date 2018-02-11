@@ -26,7 +26,7 @@ The parameters:
 print(sr.randomString(4))  # "le4o"
 print(sr.randomString(2, "abcd"))  # "ca"
 print(sr.randomString(5, numbers=False))  # "wpevn"
-print(sr.randomString(8, "abcdef", True, True))  # "1Ef67CC2"
+print(sr.randomString(8, "abcdef", True, True))  # "1EF67CC2"
 ```
 
 
