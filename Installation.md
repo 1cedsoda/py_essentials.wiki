@@ -10,7 +10,7 @@ To uninstall the package use this command:
 pip3 uninstall py_essentials
 ```
 # Importing
-Import it into pyhon like this:
+Import it into python like this:
 ```python
 import py_essentials
 ```
@@ -18,3 +18,4 @@ Or like this to keep it simple:
 ```python
 import py_essentials as pe
 ```
+# Download
