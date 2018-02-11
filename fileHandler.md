@@ -9,7 +9,6 @@ Functions to simplify dealing with files.
   - delete files
   - create files
 
-# What is fileHandler for?
 Filehandler let you easily write, edit and read files.
 The special thing about is the functionality, to write, edit and read single lines of a file.
 
