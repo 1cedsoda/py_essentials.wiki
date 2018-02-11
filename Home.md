@@ -6,7 +6,7 @@
   - [fileHandler](https://github.com/phyyyl/py_essentials/wiki/fileHandler)
   - [hashing](https://github.com/phyyyl/py_essentials/wiki/hashing)
   - [prettyPrinting](https://github.com/phyyyl/py_essentials/wiki/prettyPrinting)
-  - [simpleRandom](https://github.com/phyyyl/py_essentials/wiki/advancedList)
+  - [simpleRandom](https://github.com/phyyyl/py_essentials/wiki/simpleRandom)
 
 
 
