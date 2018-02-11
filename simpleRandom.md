@@ -23,10 +23,10 @@ The parameters:
 - `numbers` (bool) if numbers should be included in the generated string. They could also be inside of `chars`.
 - `uppercase` (bool) if this is `True` the letters will be uppercased.
 ```python
-print(randomString(4))  # "le4o"
-print(randomString(2, "abcd"))  # "ca"
-print(randomString(5, numbers=False))  # "wpevn"
-print(randomString(8, "abcdef", True, True))  # "1Ef67CC2"
+print(sr.randomString(4))  # "le4o"
+print(sr.randomString(2, "abcd"))  # "ca"
+print(sr.randomString(5, numbers=False))  # "wpevn"
+print(sr.randomString(8, "abcdef", True, True))  # "1Ef67CC2"
 ```
 
 
