@@ -15,7 +15,7 @@ from py_essetials import hashing as hs
 ## `fileChecksum(filename, algorithm='sha1', printing=False)`
 The `filename` is the path to the file. With the `algorithm` parameter you can choose between md5, sha1, sha256 and sha512. If `printing` is `True` the hash will be printed. The function itself also returns the hash.
 
-## `checksum(data, algorithm='sha1', printing=False)
+## `checksum(data, algorithm='sha1', printing=False)`
 The data parameter is the string which will be hashed.
 With the `algorithm` parameter you can choose between md5, sha1, sha256, and sha512. If `printing` is `True` the hash will be printed. The function itself also returns the hash.
 
