@@ -55,9 +55,9 @@ advList[0, 2]  # 3
 advList[0, -1]  # 4
 advList[1, -1]  # 1
 ```
-# `randomize(apply=True)`
+# `randomize(applychanges=True)`
 This function shuffles the `core` variable and returns it.
-If `apply` is `True` the `core` list will change to the new shuffled version.
+If `applychanges` is `True` the `core` list will change to the new shuffled version.
 If it is `False` the `core` doesn't change
 ```python
 print(advList)  # [1,2,3,4]
@@ -68,9 +68,9 @@ print(advList)  # [1,2,3,4]
 print(advList.randomize())  # [2,3,1,4]
 print(advList)  # [2,3,1,4]
 ```
-# `poprandom(apply=True)`
+# `poprandom(applychanges=True)`
 This function pops a random value and returns it.
-If `apply` is `True` the `core` list will change to the new version.
+If `applychanges` is `True` the `core` list will change to the new version.
 If it is `False` the `core` doesn't change
 ```python
 print(advList)  # [1,2,3,4]
@@ -81,9 +81,9 @@ print(advList)  # [1,2,3,4]
 print(advList.poprandom())  # [1,2,3]
 print(advList)  # [1,2,3]
 ```
-# `mirror(apply=True)`
+# `mirror(applychanges=True)`
 This function mirrors the `core` variable and returns it.
-If `apply` is `True` the `core` list will change to the new mirrored version.
+If `applychanges` is `True` the `core` list will change to the new mirrored version.
 If it is `False` the `core` doesn't change
 ```python
 print(advList)  # [1,2,3,4]
