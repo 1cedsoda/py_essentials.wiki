@@ -34,7 +34,7 @@ Returna a random RGB tuple.
 Returna a random Hex/HTML color string.
 ```python
 # Example:
-"#ef5c76
+"#ef5c76"
 ```
 
 
