@@ -25,7 +25,7 @@ from py_essetials import advancedList as al
     - `poprandom(apply=True)`
     - `mirror(apply=True)`
 
-# Create an List Object
+## Create an List Object
 The Object contains a variable called `core` wich is a simple list. Everything of the functionality is built arount it
 ```python
 # Way 1
@@ -36,7 +36,7 @@ advList.core = [1,2,3,4]  # set the variable
 advList = al.List([1,2,3,4])  # create the Object and set the variable
 ```
 
-# Indexing
+## Indexing
 The indexing is pretty similar to a normal string or list.
 The first entry has the index 0. You can use slices.
 ```python
@@ -55,7 +55,7 @@ advList[0, 2]  # 3
 advList[0, -1]  # 4
 advList[1, -1]  # 1
 ```
-# `randomize(applychanges=True)`
+## `randomize(applychanges=True)`
 This function shuffles the `core` variable and returns it.
 If `applychanges` is `True` the `core` list will change to the new shuffled version.
 If it is `False` the `core` doesn't change
@@ -68,7 +68,7 @@ print(advList)  # [1,2,3,4]
 print(advList.randomize())  # [2,3,1,4]
 print(advList)  # [2,3,1,4]
 ```
-# `poprandom(applychanges=True)`
+## `poprandom(applychanges=True)`
 This function pops a random value and returns it.
 If `applychanges` is `True` the `core` list will change to the new version.
 If it is `False` the `core` doesn't change
@@ -81,7 +81,7 @@ print(advList)  # [1,2,3,4]
 print(advList.poprandom())  # [1,2,3]
 print(advList)  # [1,2,3]
 ```
-# `mirror(applychanges=True)`
+## `mirror(applychanges=True)`
 This function mirrors the `core` variable and returns it.
 If `applychanges` is `True` the `core` list will change to the new mirrored version.
 If it is `False` the `core` doesn't change
