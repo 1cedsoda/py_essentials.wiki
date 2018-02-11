@@ -1,6 +1,6 @@
 # Welcome to the py_essentials wiki!
 ### Find out everything about installation, download and importing
-  - [Installation & Importing](https://github.com/phyyyl/py_essentials/wiki/installation)
+  - [Installation, Download, Importing & more](https://github.com/phyyyl/py_essentials/wiki/Installation,-Download,-Importing-&-more)
 ### Here you can find out how the package is working and find examples.
   - [advancedList](https://github.com/phyyyl/py_essentials/wiki/advancedList)
 
