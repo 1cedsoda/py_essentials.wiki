@@ -31,10 +31,21 @@ Returna a random RGB tuple.
 ```
 
 ## `randomHexColor()`
-Returna a random Hex/HTML color string.
+Returnas a random Hex/HTML color string.
 ```python
 # Example:
 "#ef5c76"
+```
+
+## `coinflip()`
+Retuns `True` or `False`.
+For a quick randomized decision in if-loops.
+```python
+# Example
+if coinflip():
+    print("A")
+else:
+    print("B")
 ```
 
 
