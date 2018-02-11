@@ -7,8 +7,6 @@ Contains a class called List. It's an extension to normal lists.
   - random poping
   - mirroring
 
-# What is advancedList for?
-The advancedList submodule contains a class called List.
 The most special things about the advanced List is the relative Indexing.
 This means that you can specify where the zero point of indexing should start.
 It's also possible to get the values of indexes, which are higher than the actual amount of values in the list.
