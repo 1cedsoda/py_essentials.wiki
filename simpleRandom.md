@@ -13,7 +13,7 @@ from Py_essentials import simpleRandom as sr
 - `randomString(digits, chars=string.ascii_uppercase, numbers=True, uppercase=False)`
 - `randomRGB()`
 - `randomHexColor()`
-- `coinflip()
+- `coinflip()`
 
 ## `randomString(digits, chars=string.ascii_uppercase, numbers=True, uppercase=False)`
 This function let you generate random strings.
