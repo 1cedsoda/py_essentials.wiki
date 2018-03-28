@@ -25,11 +25,11 @@ from py_essetials import advancedList as al
 ## Create an List Object
 The Object contains a variable called `core` wich is the list that is wrapped. Everything of the functionality is built arount it.
 ```python
-# Way 1
+# Method 1
 advList = al.List()  # create the Object
 advList.core = [1,2,3,4]  # set the variable
 
-# Way 2
+# Method 2
 advList = al.List([1,2,3,4])  # create the Object and set the variable
 ```
 
