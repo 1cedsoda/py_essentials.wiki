@@ -9,7 +9,7 @@ Contains a class called List. It's a [wrapperclass](https://en.wikipedia.org/wik
 The most special things about the advanced List is the relative Indexing.
 This means that you can specify where the zero point of indexing should be.
 It's also possible to get the values of indexes, which are higher than the actual amount of entries in the list.
-This works also with negative indexes. So you could imagine it as a kind of loop so you won't get an IndexError, when you are using integers.
+This works also with negative indexes. So you could imagine it as a kind of loop so you won't ever get an IndexError, when you are using integers.
 
 # Importing
 ```python
