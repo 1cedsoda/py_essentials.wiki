@@ -1,4 +1,3 @@
-# hashing
 Functions to simplify hashing files and strings and creating a treeview with filehashes.
 
 # Importing
