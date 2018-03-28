@@ -6,7 +6,7 @@ High-level implementations of the random package.
 
 # Importing
 ```python
-from Py_essentials import simpleRandom as sr
+from py_essentials import simpleRandom as sr
 ```
 # What does the advancedList.py contain?
 - `randomString(digits, chars=string.ascii_uppercase, numbers=True, uppercase=False)`
@@ -30,7 +30,7 @@ print(sr.randomString(8, "abcdef", True, True))  # "1EF67CC2"
 
 
 ## `randomRGB()`
-Returna a random RGB tuple.
+Returns a random RGB tuple.
 ```python
 # Example:
 (176, 23, 59)
