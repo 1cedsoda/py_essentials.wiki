@@ -19,5 +19,5 @@ Or like this to keep it simple:
 import py_essentials as pe
 ```
 # Download
-[.zip](https://github.com/phyyyl/py_essentials/archive/master.zip)
-[.tar.gz](https://github.com/phyyyl/py_essentials/archive/master.tar.gz)
+[py_essentials.zip](https://github.com/phyyyl/py_essentials/archive/master.zip)
+[py_essentials.tar.gz](https://github.com/phyyyl/py_essentials/archive/master.tar.gz)
