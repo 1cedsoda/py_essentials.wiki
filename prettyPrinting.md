@@ -1,4 +1,3 @@
-# prettyPrinting
 This submodule let you print colored text and more.
 
 # Importing
