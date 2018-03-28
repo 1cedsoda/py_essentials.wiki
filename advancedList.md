@@ -1,4 +1,4 @@
-Contains a class called List. It's a [wrapperclass](https://en.wikipedia.org/wiki/Primitive_wrapper_class) normal lists.
+Contains a class called List. It's a [wrapperclass](https://en.wikipedia.org/wiki/Primitive_wrapper_class) for normal lists.
   - relative Indexing
   - endless Indexing
   - endless negative Indexing
