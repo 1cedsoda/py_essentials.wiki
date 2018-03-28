@@ -1,4 +1,3 @@
-# advancedList
 Contains a class called List. It's an extension to normal lists.
   - relative Indexing
   - endless Indexing
