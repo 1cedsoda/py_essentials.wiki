@@ -1,4 +1,3 @@
-# fileHandler
 Functions to simplify dealing with files.
   - reading files
   - reading json files
