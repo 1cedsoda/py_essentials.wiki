@@ -23,7 +23,7 @@ from py_essetials import advancedList as al
     - `mirror(apply=True)`
 
 ## Create an List Object
-The Object contains a variable called `core` wich is a simple list. Everything of the functionality is built arount it
+The Object contains a variable called `core` wich is the list that is wrapped. Everything of the functionality is built arount it
 ```python
 # Way 1
 advList = al.List()  # create the Object
