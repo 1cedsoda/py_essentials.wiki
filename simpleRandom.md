@@ -23,7 +23,7 @@ The parameters:
 - `uppercase` (bool) if this is `True` the letters will be uppercased.
 ```python
 print(sr.randomString(4))  # "LE4O"
-print(sr.randomString(2, "abcd"))  # "CA"
+print(sr.randomString(2, "abcd"))  # "ca"
 print(sr.randomString(5, numbers=False))  # "WPENV"
 print(sr.randomString(8, "abcdef", True, False))  # "1ef67cc2"
 ```
